@@ -12,7 +12,7 @@ Ensuite, ouvre toujours le jeu avec le launcher : il installe chaque nouvelle ve
 
 ## Jouer entre amis
 
-Chacun installe le jeu avec le lien ci-dessus et garde la même version. Dans le jeu, choisis ton personnage puis **Entre amis**. Une personne clique sur **Héberger** et envoie son invitation, les autres la collent et cliquent sur **Rejoindre avec un code**. Aucun compte à créer. Ne joue qu’avec des personnes de confiance : la liaison est directe entre vos ordinateurs.
+Chacun installe le jeu avec le lien ci-dessus et garde la même version. Dans le jeu, choisis ton personnage puis **Entre amies**. Une personne clique sur **Héberger** et envoie son invitation, les autres la collent et cliquent sur **Rejoindre avec un code**. Aucun compte à créer. Ne joue qu’avec des personnes de confiance : la liaison est directe entre vos ordinateurs.
 
 Les personnages sont enregistrés à part, dans `%APPDATA%\Godot\app_userdata\Valbrume`. Une mise à jour ne les efface pas.
 
